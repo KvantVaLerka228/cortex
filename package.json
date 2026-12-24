@@ -15,5 +15,11 @@
     },
     "optionalDependencies": {
         "@laravel/multiplex": "^0.4.1"
+    },
+    "dependencies": {
+        "chart.js": "^4.6.3",
+        "cytoscape": "^3.35.1",
+        "katex": "^0.19.1",
+        "prismjs": "^1.30.0"
     }
 }
